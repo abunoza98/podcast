@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 39° top, rain likely"
+  },
+  {
+   "startTime": 20.67,
+   "title": "NT kids in jail record high"
+  },
+  {
+   "startTime": 74.6,
+   "title": "Boy drowns, Gaza flooding"
+  },
+  {
+   "startTime": 125.18,
+   "title": "FedNow adds cross‑border option"
+  },
+  {
+   "startTime": 152.07,
+   "title": "Stripe launches stablecoin card"
+  },
+  {
+   "startTime": 180.92,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 328.32,
+   "title": "Yamal out with hamstring"
+  },
+  {
+   "startTime": 374.96,
+   "title": "Man Utd woes continue"
+  },
+  {
+   "startTime": 395.82,
+   "title": "Pro wrestling"
+  }
+ ]
+}

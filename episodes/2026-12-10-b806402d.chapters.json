@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 26° top"
+  },
+  {
+   "startTime": 20.27,
+   "title": "Federal Court clears Santos gas project"
+  },
+  {
+   "startTime": 66.07,
+   "title": "Nvidia CEO cuts salary to $1"
+  },
+  {
+   "startTime": 113.2,
+   "title": "Visa CEO slams card rate cap proposal"
+  },
+  {
+   "startTime": 123.75,
+   "title": "Karta raises $50m for US credit cards"
+  },
+  {
+   "startTime": 142.27,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 265.8,
+   "title": "Real Madrid thrash Arsenal in Champions League"
+  },
+  {
+   "startTime": 312.32,
+   "title": "Liverpool's comeback reputation ends"
+  },
+  {
+   "startTime": 347.82,
+   "title": "Your FPL team: new injury news"
+  },
+  {
+   "startTime": 368.75,
+   "title": "Pro wrestling"
+  }
+ ]
+}

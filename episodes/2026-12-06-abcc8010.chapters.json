@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 28° top, 27% chance of showers"
+  },
+  {
+   "startTime": 17.28,
+   "title": "Hostages killed in Pakistan mine attack"
+  },
+  {
+   "startTime": 61.64,
+   "title": "Fort Hood shooter executed by firing squad"
+  },
+  {
+   "startTime": 106.51,
+   "title": "Payments"
+  },
+  {
+   "startTime": 182.3,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 299.94,
+   "title": "Man Utd claim first win under Pochettino"
+  },
+  {
+   "startTime": 315.37,
+   "title": "Chelsea impress in victory over 10‑man Liverpool"
+  },
+  {
+   "startTime": 329.96,
+   "title": "Pro wrestling"
+  }
+ ]
+}
