@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 30° top, rain likely"
+  },
+  {
+   "startTime": 19.88,
+   "title": "Bondi shooting tragedy still fresh"
+  },
+  {
+   "startTime": 83.35,
+   "title": "China quake kills many"
+  },
+  {
+   "startTime": 159.05,
+   "title": "Payments"
+  },
+  {
+   "startTime": 277.15,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 461.7,
+   "title": "Football and sport"
+  },
+  {
+   "startTime": 572.48,
+   "title": "Pro wrestling"
+  },
+  {
+   "startTime": 677.28,
+   "title": "Football Pyramids: last week"
+  }
+ ]
+}

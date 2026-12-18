@@ -1,0 +1,1141 @@
+{
+ "date": "2026-12-19",
+ "ran_at": "2026-12-19T09:00:43+11:00",
+ "engine": "elevenlabs",
+ "duration": "6:25",
+ "spoken_chars": 6423,
+ "warnings": [],
+ "fact_check_fixes": [
+  {
+   "part": "Football and sport",
+   "was": "The win was highlighted in the season’s final highlights reel, underscoring Bayern’s strength at the Allianz Arena.",
+   "now": "(removed)",
+   "why": "Not mentioned in source"
+  },
+  {
+   "part": "Football and sport",
+   "was": "As the new year approaches, the German champions look ahead to the next round of fixtures, with fans waiting to see who they’ll face next.",
+   "now": "(removed)",
+   "why": "No source support"
+  },
+  {
+   "part": "Pro wrestling",
+   "was": "Looking ahead, Zayn’s SmackDown segment will likely set up the next chapter in his feud with Owens, especially as the Undisputed title picture tightens ahead of the upcoming league‑phase wrestling calendar.",
+   "now": "(removed)",
+   "why": "Speculative; no source support"
+  },
+  {
+   "part": "Pro wrestling",
+   "was": "Francis and Black’s new reigns add fresh contenders to TNA’s championship scene, with their next defenses expected to shape the promotion’s mid‑season storylines.",
+   "now": "(removed)",
+   "why": "Speculation not in source"
+  },
+  {
+   "part": "Pro wrestling",
+   "was": "AE W’s Blu‑ray rollout promises broader access to its 2026 pay‑per‑views, which could boost fan engagement as the physical‑media market resurges, while the extended SmackDown format hints at longer builds and more in‑depth segments for the flagship show.",
+   "now": "(removed)",
+   "why": "Speculative; not in source"
+  }
+ ],
+ "groq_tokens": {
+  "openai/gpt-oss-120b": 33163
+ },
+ "minutes": 3.6,
+ "weather": {
+  "place": "St Leonards",
+  "top": 21.6,
+  "low": 18.5,
+  "rain_chance": 79,
+  "rain_mm": 3.7,
+  "uv": 7.55,
+  "gusts": 37.1
+ },
+ "fpl": {
+  "team": "Arrow Sport XI",
+  "gameweek": 15,
+  "finished": true,
+  "points": 36,
+  "rank": 7323885,
+  "deadline": "2026-12-19T22:00:00+11:00",
+  "deadline_hours": 13,
+  "next_gameweek": 16,
+  "pending_transfers_visible": false,
+  "flags": [
+   "Calvert-Lewin (LEE), starter: Knock - 75% chance of playing (75% chance of playing)",
+   "Virgil (LIV), bench: Knee injury - 25% chance of playing (25% chance of playing)",
+   "João Pedro (CHE), bench: Thigh injury - 75% chance of playing (75% chance of playing)"
+  ],
+  "focus": [
+   "Deadline reminder for gameweek 16: when it is, in one or two sentences. Don't talk through his players or their fixtures: FPL hides transfers made since the last deadline, so the squad in the facts may already be out of date. Only mention a player if his team has a blank or double gameweek.",
+   "NEW injury or availability news in his last saved squad (he may already have transferred some of them out, so say 'if he's still in your team') (make clear it's new): Calvert-Lewin (LEE), starter: Knock - 75% chance of playing (75% chance of playing); Virgil (LIV), bench: Knee injury - 25% chance of playing (25% chance of playing); João Pedro (CHE), bench: Thigh injury - 75% chance of playing (75% chance of playing)"
+  ]
+ },
+ "results": {
+  "leagues": {
+   "Premier League": 0,
+   "La Liga": 0,
+   "Serie A": 2,
+   "Bundesliga": 1,
+   "Ligue 1": 0,
+   "Champions League": 0,
+   "Europa League": 0,
+   "Conference League": 18,
+   "A-League Men": 1,
+   "Nations League": 0,
+   "NFL": 1,
+   "NBA": 3
+  },
+  "new_results": 26,
+  "left_out_for_stories": [
+   "Bayern Munich v Werder Bremen"
+  ]
+ },
+ "site_stats": {
+  "played": false,
+  "why": "not due today"
+ },
+ "feeds": [
+  {
+   "section": "news",
+   "feed": "ABC Top Stories",
+   "url": "https://www.abc.net.au/news/feed/10719986/rss.xml",
+   "ok": true,
+   "kept": 25,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 0.5
+  },
+  {
+   "section": "news",
+   "feed": "ABC Just In",
+   "url": "https://www.abc.net.au/news/feed/10719976/rss.xml",
+   "ok": true,
+   "kept": 24,
+   "skipped": 1,
+   "old": 0,
+   "newest_hours": 0.2
+  },
+  {
+   "section": "news",
+   "feed": "ABC World",
+   "url": "https://www.abc.net.au/news/feed/104217382/rss.xml",
+   "ok": true,
+   "kept": 4,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 27.3
+  },
+  {
+   "section": "news",
+   "feed": "Guardian Australia",
+   "url": "https://www.theguardian.com/australia-news/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/australia-news/rss"
+  },
+  {
+   "section": "news",
+   "feed": "SBS News",
+   "url": "https://www.sbs.com.au/news/topic/latest/feed",
+   "ok": true,
+   "kept": 12,
+   "skipped": 1,
+   "old": 12,
+   "newest_hours": 0.6
+  },
+  {
+   "section": "news",
+   "feed": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "ok": true,
+   "kept": 17,
+   "skipped": 1,
+   "old": 3,
+   "newest_hours": 0.3
+  },
+  {
+   "section": "news",
+   "feed": "Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
+  },
+  {
+   "section": "news",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "ok": true,
+   "kept": 25,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 0.4
+  },
+  {
+   "section": "payments",
+   "feed": "Payments Dive",
+   "url": "https://www.paymentsdive.com/feeds/news/",
+   "ok": true,
+   "kept": 2,
+   "skipped": 0,
+   "old": 8,
+   "newest_hours": 6.8
+  },
+  {
+   "section": "payments",
+   "feed": "Finextra",
+   "url": "https://www.finextra.com/rss/headlines.aspx",
+   "ok": true,
+   "kept": 10,
+   "skipped": 1,
+   "old": 14,
+   "newest_hours": 3.2
+  },
+  {
+   "section": "payments",
+   "feed": "PYMNTS",
+   "url": "https://www.pymnts.com/feed/",
+   "ok": true,
+   "kept": 10,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 0.6
+  },
+  {
+   "section": "payments",
+   "feed": "Google News (AU payments)",
+   "url": "https://news.google.com/rss/search?q=(Visa+OR+Mastercard+OR+Amex+OR+Adyen+OR+Stripe+OR+Tyro+OR+eftpos+OR+surcharging)+-immigration+-migration+-%22student+visa%22+-%22visa+holders%22+-%22visa+grants%22+-%22visa+applications%22+-%22working+holiday%22+-%22Home+Affairs%22+-%22Amex+Stadium%22+-%22Tip-Off%22+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 25,
+   "newest_hours": 65.4
+  },
+  {
+   "section": "sport",
+   "feed": "BBC Football",
+   "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   "ok": true,
+   "kept": 20,
+   "skipped": 1,
+   "old": 4,
+   "newest_hours": 0.2
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian Football",
+   "url": "https://www.theguardian.com/football/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian A-League",
+   "url": "https://www.theguardian.com/football/a-league/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/a-league/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian Australia Sport",
+   "url": "https://www.theguardian.com/sport/australia-sport/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/sport/australia-sport/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Sky Sports Football",
+   "url": "https://www.skysports.com/rss/11095",
+   "ok": true,
+   "kept": 17,
+   "skipped": 0,
+   "old": 3,
+   "newest_hours": 3.0
+  },
+  {
+   "section": "sport",
+   "feed": "ABC Sport",
+   "url": "https://www.abc.net.au/news/feed/103728570/rss.xml",
+   "ok": true,
+   "kept": 4,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 12.9
+  },
+  {
+   "section": "sport",
+   "feed": "BBC Sport",
+   "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "ok": true,
+   "kept": 22,
+   "skipped": 1,
+   "old": 2,
+   "newest_hours": 0.2
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Dinamo Zagreb",
+   "url": "https://news.google.com/rss/search?q=%22Dinamo+Zagreb%22+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 13,
+   "skipped": 1,
+   "old": 11,
+   "newest_hours": 3.7
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Croatian football",
+   "url": "https://news.google.com/rss/search?q=Dinamo+OR+Hajduk+OR+HNL+OR+reprezentacija+when:2d&hl=hr&gl=HR&ceid=HR:hr",
+   "ok": true,
+   "kept": 16,
+   "skipped": 2,
+   "old": 7,
+   "newest_hours": 3.2
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Croatia national team",
+   "url": "https://news.google.com/rss/search?q=%22Croatia%22+football+OR+Modric+OR+Gvardiol+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 12,
+   "skipped": 2,
+   "old": 8,
+   "newest_hours": 0.7
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Kansas City Chiefs",
+   "url": "https://news.google.com/rss/search?q=%22Kansas+City+Chiefs%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "kept": 21,
+   "skipped": 4,
+   "old": 0,
+   "newest_hours": 0.7
+  },
+  {
+   "section": "teams",
+   "feed": "Guardian NFL",
+   "url": "https://www.theguardian.com/sport/nfl/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/sport/nfl/rss"
+  },
+  {
+   "section": "teams",
+   "feed": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/rss/headlines/nfl/",
+   "ok": true,
+   "kept": 17,
+   "skipped": 8,
+   "old": 0,
+   "newest_hours": 1.7
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Boston Celtics",
+   "url": "https://news.google.com/rss/search?q=%22Boston+Celtics%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "kept": 18,
+   "skipped": 6,
+   "old": 1,
+   "newest_hours": 0.5
+  },
+  {
+   "section": "teams",
+   "feed": "CelticsBlog",
+   "url": "https://www.celticsblog.com/rss/current.xml",
+   "ok": true,
+   "kept": 6,
+   "skipped": 0,
+   "old": 4,
+   "newest_hours": 0.5
+  },
+  {
+   "section": "teams",
+   "feed": "Yahoo Sports NBA",
+   "url": "https://sports.yahoo.com/nba/rss.xml",
+   "ok": true,
+   "kept": 21,
+   "skipped": 4,
+   "old": 0,
+   "newest_hours": 1.1
+  },
+  {
+   "section": "teams",
+   "feed": "CBS Sports NBA",
+   "url": "https://www.cbssports.com/rss/headlines/nba/",
+   "ok": true,
+   "kept": 13,
+   "skipped": 5,
+   "old": 7,
+   "newest_hours": 0.8
+  },
+  {
+   "section": "teams",
+   "feed": "BBC Man City",
+   "url": "https://feeds.bbci.co.uk/sport/football/teams/manchester-city/rss.xml",
+   "ok": true,
+   "kept": 4,
+   "skipped": 0,
+   "old": 20,
+   "newest_hours": 9.5
+  },
+  {
+   "section": "teams",
+   "feed": "Guardian Man City",
+   "url": "https://www.theguardian.com/football/manchestercity/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/manchestercity/rss"
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: St George Dragons",
+   "url": "https://news.google.com/rss/search?q=%22St+George+Illawarra%22+OR+%22Dragons%22+NRL+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 21,
+   "skipped": 0,
+   "old": 4,
+   "newest_hours": 0.8
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Eurovision",
+   "url": "https://news.google.com/rss/search?q=Eurovision+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 23,
+   "skipped": 0,
+   "old": 2,
+   "newest_hours": 0.9
+  },
+  {
+   "section": "teams",
+   "feed": "ESCXtra (Eurovision)",
+   "url": "https://escxtra.com/feed/",
+   "ok": true,
+   "kept": 1,
+   "skipped": 0,
+   "old": 9,
+   "newest_hours": 9.1
+  },
+  {
+   "section": "teams",
+   "feed": "Eurovoix (Eurovision)",
+   "url": "https://eurovoix.com/feed/",
+   "ok": true,
+   "kept": 9,
+   "skipped": 0,
+   "old": 6,
+   "newest_hours": 4.6
+  },
+  {
+   "section": "wrestling",
+   "feed": "Reddit r/SquaredCircle (top today)",
+   "url": "https://www.reddit.com/r/SquaredCircle/top/.rss?t=day&limit=25",
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/SquaredCircle/top/.rss?t=day&limit=25"
+  },
+  {
+   "section": "wrestling",
+   "feed": "F4W / Wrestling Observer",
+   "url": "https://www.f4wonline.com/feed/",
+   "ok": true,
+   "kept": 21,
+   "skipped": 4,
+   "old": 0,
+   "newest_hours": 0.0
+  },
+  {
+   "section": "wrestling",
+   "feed": "POST Wrestling",
+   "url": "https://www.postwrestling.com/feed/",
+   "ok": true,
+   "kept": 14,
+   "skipped": 0,
+   "old": 6,
+   "newest_hours": 0.2
+  },
+  {
+   "section": "wrestling",
+   "feed": "PWTorch",
+   "url": "https://www.pwtorch.com/site/feed/",
+   "ok": true,
+   "kept": 10,
+   "skipped": 10,
+   "old": 5,
+   "newest_hours": 0.3
+  },
+  {
+   "section": "wrestling",
+   "feed": "Wrestling Inc",
+   "url": "https://www.wrestlinginc.com/feed/",
+   "ok": true,
+   "kept": 20,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 1.1
+  },
+  {
+   "section": "wrestling",
+   "feed": "Wrestleview",
+   "url": "https://www.wrestleview.com/feed/",
+   "ok": true,
+   "kept": 10,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 16.5
+  }
+ ],
+ "private_sections": {
+  "clients": {
+   "feeds_ok": 5,
+   "feeds": 5,
+   "stories": 0
+  }
+ },
+ "candidates": {
+  "news": [
+   {
+    "title": "Luigi Mangione jailed for more than 35 years for stalking healthcare CEO",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories",
+     "Al Jazeera",
+     "SBS News"
+    ],
+    "score": 5.738,
+    "covered": false
+   },
+   {
+    "title": "Justin Timberlake reveals he was sexually abused as a toddler",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories",
+     "BBC World"
+    ],
+    "score": 4.536,
+    "covered": false
+   },
+   {
+    "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.543,
+    "covered": false
+   },
+   {
+    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "sources": [
+     "BBC World",
+     "SBS News"
+    ],
+    "score": 3.475,
+    "covered": false
+   },
+   {
+    "title": "Family shocked after regional Victorian hospital sent baby home with skull fracture",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.344,
+    "covered": false
+   },
+   {
+    "title": "'Unbearable' illness doubted for decades has new data to back its case",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.292,
+    "covered": false
+   },
+   {
+    "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.24,
+    "covered": false
+   },
+   {
+    "title": "Rubbish strike to hit bin collections across Victoria ahead of Christmas",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.228,
+    "covered": false
+   },
+   {
+    "title": "Filipino political dynasty on its knees after impeachment trial",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.138,
+    "covered": false
+   },
+   {
+    "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.13,
+    "covered": false
+   },
+   {
+    "title": "LNP's 'code' to One Nation voters dressed up as community consultation",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.075,
+    "covered": false
+   },
+   {
+    "title": "The women who travel vast distances for pregnancy care, leaving kids behind",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 2.979,
+    "covered": false
+   }
+  ],
+  "payments": [
+   {
+    "title": "Amex, Fiserv expand ties",
+    "sources": [
+     "Payments Dive"
+    ],
+    "score": 1.525,
+    "covered": false
+   },
+   {
+    "title": "Bunq wins regulatory green light in Canada",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.447,
+    "covered": false
+   },
+   {
+    "title": "Fiserv takes on quantum cyber threat with new security practice",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.411,
+    "covered": false
+   },
+   {
+    "title": "FCA fines Equifax for failing to protect consumer credit data",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.392,
+    "covered": false
+   },
+   {
+    "title": "Block agrees $964m settlement over Cash App AML failures",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.388,
+    "covered": false
+   },
+   {
+    "title": "Bitget secures full Licence from Dubai's Virtual Assets Regulatory Authority",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.348,
+    "covered": false
+   },
+   {
+    "title": "Finextra & Volante release the sixth edition of The Payments Modernisation Survey",
+    "sources": [
+     "Finextra"
+    ],
+    "score": 1.283,
+    "covered": false
+   },
+   {
+    "title": "Microsoft Copilot Paid Seat Growth Hits Record Low",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.192,
+    "covered": false
+   },
+   {
+    "title": "European Neobank Bunq Secures Canadian Licenses to Target Cross-Border Users",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.186,
+    "covered": false
+   },
+   {
+    "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.172,
+    "covered": false
+   },
+   {
+    "title": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.165,
+    "covered": false
+   },
+   {
+    "title": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.155,
+    "covered": false
+   }
+  ],
+  "sport": [
+   {
+    "title": "Football regulator opens investigation into Hull City",
+    "sources": [
+     "BBC Football",
+     "BBC Sport",
+     "Sky Sports Football"
+    ],
+    "score": 4.205,
+    "covered": false
+   },
+   {
+    "title": "Man Utd boss Pochettino happy with Rashford talks",
+    "sources": [
+     "BBC Football",
+     "BBC Sport",
+     "Sky Sports Football"
+    ],
+    "score": 4.045,
+    "covered": false
+   },
+   {
+    "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.349,
+    "covered": false
+   },
+   {
+    "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.338,
+    "covered": false
+   },
+   {
+    "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.331,
+    "covered": false
+   },
+   {
+    "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.17,
+    "covered": false
+   },
+   {
+    "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.132,
+    "covered": false
+   },
+   {
+    "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.082,
+    "covered": false
+   },
+   {
+    "title": "Arsenal to face PSG in Champions League play-off",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 2.771,
+    "covered": false
+   },
+   {
+    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 2.724,
+    "covered": false
+   },
+   {
+    "title": "Why Arsenal spent £850k to make Cushing head coach",
+    "sources": [
+     "BBC Football",
+     "BBC Sport",
+     "Sky Sports Football"
+    ],
+    "score": 2.604,
+    "covered": true
+   },
+   {
+    "title": "Brazil striker Endrick wants to leave Real Madrid",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 2.577,
+    "covered": false
+   }
+  ],
+  "teams": [
+   {
+    "title": "Festivali i Këngës 65 Semi-Final 1 qualifiers announced",
+    "sources": [
+     "ESCXtra (Eurovision)",
+     "Eurovoix (Eurovision)",
+     "Google News: Eurovision"
+    ],
+    "score": 2.654,
+    "covered": false
+   },
+   {
+    "title": "Utah Jazz (7-21) at Boston Celtics (19-8) Game #28 12/18/26 - CelticsBlog",
+    "sources": [
+     "CelticsBlog",
+     "Google News: Boston Celtics"
+    ],
+    "score": 2.291,
+    "covered": false
+   },
+   {
+    "title": "Celtics trade rumors: Boston ‘calling around’ on Anthony Davis - Boston Herald",
+    "sources": [
+     "CelticsBlog",
+     "Google News: Boston Celtics"
+    ],
+    "score": 2.204,
+    "covered": false
+   },
+   {
+    "title": "Coach Leko: We're ready for the derby, I can see the players can barely wait for the match - Dinamo Zagreb",
+    "sources": [
+     "Google News: Croatian football",
+     "Google News: Dinamo Zagreb"
+    ],
+    "score": 2.151,
+    "covered": false
+   },
+   {
+    "title": "Media accreditation closed for the Dinamo - Hajduk match - Dinamo Zagreb",
+    "sources": [
+     "Google News: Croatian football",
+     "Google News: Dinamo Zagreb"
+    ],
+    "score": 2.117,
+    "covered": false
+   },
+   {
+    "title": "What does an NBA Expansion Draft look like for Celtics? - CelticsBlog",
+    "sources": [
+     "CelticsBlog",
+     "Google News: Boston Celtics"
+    ],
+    "score": 2.116,
+    "covered": false
+   },
+   {
+    "title": "Tyrese Haliburton will miss extended time as Pacers get bad news on injury",
+    "sources": [
+     "CBS Sports NBA",
+     "Yahoo Sports NBA"
+    ],
+    "score": 2.058,
+    "covered": false
+   },
+   {
+    "title": "Armenia will host the 25th Junior Eurovision Song Contest - Eurovision.tv",
+    "sources": [
+     "Eurovoix (Eurovision)",
+     "Google News: Eurovision"
+    ],
+    "score": 2.011,
+    "covered": false
+   },
+   {
+    "title": "🇨🇾 Cyprus: 341 Songs Received for Eurovision 2027",
+    "sources": [
+     "Eurovoix (Eurovision)",
+     "Google News: Eurovision"
+    ],
+    "score": 1.991,
+    "covered": false
+   },
+   {
+    "title": "🇧🇬 Eurovision 2027: Five Sites Shut Down Over Fake Tickets",
+    "sources": [
+     "Eurovoix (Eurovision)",
+     "Google News: Eurovision"
+    ],
+    "score": 1.975,
+    "covered": false
+   },
+   {
+    "title": "🇪🇸 Spain: RTVE Board of Directors to Debate Eurovision 2027 Participation on December 23",
+    "sources": [
+     "Eurovoix (Eurovision)",
+     "Google News: Eurovision"
+    ],
+    "score": 1.931,
+    "covered": false
+   },
+   {
+    "title": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured",
+    "sources": [
+     "CBS Sports NBA",
+     "CBS Sports NFL"
+    ],
+    "score": 1.73,
+    "covered": false
+   }
+  ],
+  "wrestling": [
+   {
+    "title": "TNA Impact TV viewership & 18-49 demo drops for last week’s episode",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "Wrestling Inc"
+    ],
+    "score": 2.75,
+    "covered": false
+   },
+   {
+    "title": "WWE NXT TV ratings see upswing for TLC fallout show",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "Wrestling Inc"
+    ],
+    "score": 2.745,
+    "covered": false
+   },
+   {
+    "title": "Sami Zayn appearance added to WWE SmackDown",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "POST Wrestling"
+    ],
+    "score": 2.739,
+    "covered": false
+   },
+   {
+    "title": "AJ Francis, Elayna Black earn singles gold on TNA Impact",
+    "sources": [
+     "POST Wrestling",
+     "Wrestling Inc"
+    ],
+    "score": 2.63,
+    "covered": false
+   },
+   {
+    "title": "TNA announces multi-year deal with StarTimes in Africa",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "Wrestleview"
+    ],
+    "score": 2.592,
+    "covered": false
+   },
+   {
+    "title": "POST NEWS: AEW Worlds End Media Call, C2 Final Four & Nick Dinsmore’s health update",
+    "sources": [
+     "POST Wrestling",
+     "Wrestleview"
+    ],
+    "score": 2.358,
+    "covered": false
+   },
+   {
+    "title": "AEW & ROH releasing six events on Blu-ray DVD as part of new physical media partnership",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.8,
+    "covered": false
+   },
+   {
+    "title": "POST NEWS: SmackDown returns to 3 hours, AEW reaches agreement in Triller lawsuit",
+    "sources": [
+     "POST Wrestling"
+    ],
+    "score": 1.797,
+    "covered": false
+   },
+   {
+    "title": "WOL: AEW Worlds End, WWE Smackdown previews",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.786,
+    "covered": false
+   },
+   {
+    "title": "Matt Riddle clarifies free agent status after Tony Khan AEW comments",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.775,
+    "covered": false
+   },
+   {
+    "title": "Cody Rhodes addresses his busy WWE schedule: ‘I don’t see burnout in the future’",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.749,
+    "covered": false
+   },
+   {
+    "title": "Update on Rey Mysterio’s final WWE Madison Square Garden match",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.739,
+    "covered": false
+   }
+  ]
+ },
+ "picks": [
+  {
+   "section": "news",
+   "label": "Gun control row rumbles on",
+   "why": "Gun buyback debate resurfaces after Bondi attack",
+   "picked_by": "editor",
+   "sources": [
+    "ABC Just In",
+    "ABC Top Stories"
+   ],
+   "url": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144"
+  },
+  {
+   "section": "news",
+   "label": "Ukraine strikes Russian bridge",
+   "why": "Ukraine hits Russian bridge to Crimea",
+   "picked_by": "editor",
+   "sources": [
+    "BBC World",
+    "SBS News"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "section": "payments",
+   "label": "Amex, Fiserv expand ties",
+   "why": "Amex and Fiserv deepen partnership",
+   "picked_by": "editor",
+   "sources": [
+    "Payments Dive"
+   ],
+   "url": "https://www.paymentsdive.com/news/amex-fiserv-expand-ties/886303/"
+  },
+  {
+   "section": "payments",
+   "label": "Block agrees $964m settlement",
+   "why": "Block settles $964m over Cash App AML",
+   "picked_by": "editor",
+   "sources": [
+    "Finextra"
+   ],
+   "url": "https://www.finextra.com/newsarticle/48917/block-agrees-964m-settlement-over-cash-app-aml-failures?utm_medium=rssfinextra&utm_source=finextrafeed"
+  },
+  {
+   "section": "sport",
+   "label": "Arsenal to face PSG",
+   "why": "Arsenal Women set for PSG Champions League tie",
+   "picked_by": "editor",
+   "sources": [
+    "BBC Football",
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "section": "sport",
+   "label": "Bayern win over Werder Bremen",
+   "why": "Bayern cruise past Werder Bremen",
+   "picked_by": "editor",
+   "sources": [
+    "BBC Football",
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "section": "wrestling",
+   "label": "Sami Zayn appearance added",
+   "why": "Sami Zayn confirmed for SmackDown",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer",
+    "POST Wrestling"
+   ],
+   "url": "https://www.f4wonline.com/news/wwe/sami-zayn-appearance-added-to-wwe-smackdown/"
+  },
+  {
+   "section": "wrestling",
+   "label": "AJ Francis, Elayna Black win titles",
+   "why": "TNA Impact sees two title changes",
+   "picked_by": "editor",
+   "sources": [
+    "POST Wrestling",
+    "Wrestling Inc"
+   ],
+   "url": "https://www.postwrestling.com/2026/12/18/aj-francis-elayna-black-earn-singles-gold-on-tna-impact/"
+  },
+  {
+   "section": "wrestling",
+   "label": "AEW & ROH Blu‑ray partnership",
+   "why": "AEW/ROH announce Blu‑ray release partnership",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer"
+   ],
+   "url": "https://www.f4wonline.com/news/aew/aew-roh-releasing-six-events-blu-ray-new-partnership/"
+  },
+  {
+   "section": "wrestling",
+   "label": "SmackDown returns to 3 hours",
+   "why": "SmackDown expands to three‑hour format",
+   "picked_by": "editor",
+   "sources": [
+    "POST Wrestling"
+   ],
+   "url": "https://www.postwrestling.com/2026/12/18/post-news-smackdown-returns-to-3-hours-aew-reaches-agreement-in-triller-lawsuit/"
+  }
+ ]
+}

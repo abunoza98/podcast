@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 37° top, 27% chance of showers"
+  },
+  {
+   "startTime": 14.08,
+   "title": "Board member resigns after Grace Tame remark"
+  },
+  {
+   "startTime": 52.86,
+   "title": "Nine killed in Russian strikes on Ukraine"
+  },
+  {
+   "startTime": 93.6,
+   "title": "Arvest Bank selects Visa DPS credit platform"
+  },
+  {
+   "startTime": 118.36,
+   "title": "Bravo picks Mangopay for debt repayment wallets"
+  },
+  {
+   "startTime": 142.28,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 249.38,
+   "title": "Premier League panel backs Yoro red card"
+  },
+  {
+   "startTime": 275.53,
+   "title": "Wilcox out, impact on United and Pochettino"
+  },
+  {
+   "startTime": 290.49,
+   "title": "Pro wrestling"
+  }
+ ]
+}
