@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 22° top, rain likely"
+  },
+  {
+   "startTime": 13.99,
+   "title": "Gun control row rumbles on"
+  },
+  {
+   "startTime": 70.83,
+   "title": "Ukraine strikes Russian bridge"
+  },
+  {
+   "startTime": 123.55,
+   "title": "Amex, Fiserv expand ties"
+  },
+  {
+   "startTime": 152.91,
+   "title": "Block agrees $964m settlement"
+  },
+  {
+   "startTime": 174.74,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 243.9,
+   "title": "Arsenal to face PSG"
+  },
+  {
+   "startTime": 273.11,
+   "title": "Bayern win over Werder Bremen"
+  },
+  {
+   "startTime": 280.18,
+   "title": "Your FPL team: gameweek 16 deadline, new injury news"
+  },
+  {
+   "startTime": 313.39,
+   "title": "Pro wrestling"
+  }
+ ]
+}

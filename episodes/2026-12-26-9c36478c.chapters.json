@@ -1,0 +1,37 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 23° top, rain likely"
+  },
+  {
+   "startTime": 16.35,
+   "title": "Housing crisis drives Australians abroad"
+  },
+  {
+   "startTime": 73.34,
+   "title": "Pope prays for children in Ukraine, Gaza, Sudan"
+  },
+  {
+   "startTime": 113.75,
+   "title": "Payments"
+  },
+  {
+   "startTime": 239.75,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 270.22,
+   "title": "Australia aims to beat New Zealand on Boxing Day"
+  },
+  {
+   "startTime": 287.09,
+   "title": "Tribe out of tour after eye surgery"
+  },
+  {
+   "startTime": 313.7,
+   "title": "Pro wrestling"
+  }
+ ]
+}

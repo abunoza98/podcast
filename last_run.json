@@ -1,0 +1,1020 @@
+{
+ "date": "2026-12-26",
+ "ran_at": "2026-12-26T09:58:08+11:00",
+ "engine": "elevenlabs",
+ "duration": "6:45",
+ "spoken_chars": 6809,
+ "warnings": [
+  "Payments: editor picked too few, so 1 top-ranked story filled in"
+ ],
+ "fact_check_fixes": [
+  {
+   "part": "Scores roundup",
+   "was": "The Celtics went off in style, thumping Miami one‑thirty‑one to eighty‑five.",
+   "now": "The Celtics went off in style, thumping Miami one‑hundred‑thirty‑one to eighty‑five.",
+   "why": "Score incorrect; source says 131‑85"
+  },
+  {
+   "part": "Scores roundup",
+   "was": "Jayson Tatum poured in thirty points while Giannis Antetokounmpo led the Heat with twenty‑one, and the win cements Boston’s early surge in the league phase.",
+   "now": "Jayson Tatum poured in thirty points while Giannis Antetokounmpo led the Heat with twenty‑one.",
+   "why": "League phase claim not in source"
+  },
+  {
+   "part": "Payments",
+   "was": "Speaking of the Champions League weekend, there’s a payment story that’s been making the rounds.",
+   "now": "(removed)",
+   "why": "Source does not mention Champions League"
+  },
+  {
+   "part": "Football and sport",
+   "was": "The match forms the second encounter of the series, following a first‑day performance by Travis Head as Australia prepared to bat.",
+   "now": "The match is the second encounter of the series, with Travis Head set to bat on day five.",
+   "why": "Source mentions Head waiting to bat on day five, not first‑day performance."
+  },
+  {
+   "part": "Pro wrestling",
+   "was": "Looking ahead, the fallout from Fletcher’s comments could set up a direct promotional clash as both companies head toward their spring flagship events – AEW’s Revolution on the tenth of April and WWE’s WrestleMania later in the year.",
+   "now": "Looking ahead, the fallout from Fletcher’s comments could set up a direct promotional clash as both companies head toward their spring flagship events – AEW’s Revolution on the tenth of April, while WWE’s WrestleMania date has not been announced.",
+   "why": "Source does not state WrestleMania timing"
+  }
+ ],
+ "groq_tokens": {
+  "openai/gpt-oss-120b": 37662,
+  "openai/gpt-oss-20b": 7036
+ },
+ "minutes": 4.1,
+ "weather": {
+  "place": "St Leonards",
+  "top": 22.7,
+  "low": 14.4,
+  "rain_chance": 83,
+  "rain_mm": 3.3,
+  "uv": 8.65,
+  "gusts": 35.3
+ },
+ "fpl": {
+  "team": "Arrow Sport XI",
+  "gameweek": 16,
+  "finished": true,
+  "points": 61,
+  "rank": 7286968,
+  "deadline": "2026-12-26T22:00:00+11:00",
+  "deadline_hours": 12,
+  "next_gameweek": 17,
+  "pending_transfers_visible": false,
+  "flags": [
+   "Kelleher (BRE), bench: Suspended until 30 Dec (0% chance of playing)",
+   "Virgil (LIV), bench: Knee injury - 25% chance of playing (25% chance of playing)"
+  ],
+  "focus": []
+ },
+ "results": {
+  "leagues": {
+   "Premier League": 0,
+   "La Liga": 0,
+   "Serie A": 0,
+   "Bundesliga": 0,
+   "Ligue 1": 0,
+   "Champions League": 0,
+   "Europa League": 0,
+   "Conference League": 0,
+   "A-League Men": 0,
+   "Nations League": 0,
+   "NFL": 2,
+   "NBA": 2
+  },
+  "new_results": 4
+ },
+ "site_stats": {
+  "played": false,
+  "why": "not due today"
+ },
+ "feeds": [
+  {
+   "section": "news",
+   "feed": "ABC Top Stories",
+   "url": "https://www.abc.net.au/news/feed/10719986/rss.xml",
+   "ok": true,
+   "kept": 22,
+   "skipped": 0,
+   "old": 3,
+   "newest_hours": 1.6
+  },
+  {
+   "section": "news",
+   "feed": "ABC Just In",
+   "url": "https://www.abc.net.au/news/feed/10719976/rss.xml",
+   "ok": true,
+   "kept": 24,
+   "skipped": 1,
+   "old": 0,
+   "newest_hours": 0.1
+  },
+  {
+   "section": "news",
+   "feed": "ABC World",
+   "url": "https://www.abc.net.au/news/feed/104217382/rss.xml",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 4,
+   "newest_hours": 26.4
+  },
+  {
+   "section": "news",
+   "feed": "Guardian Australia",
+   "url": "https://www.theguardian.com/australia-news/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/australia-news/rss"
+  },
+  {
+   "section": "news",
+   "feed": "SBS News",
+   "url": "https://www.sbs.com.au/news/topic/latest/feed",
+   "ok": true,
+   "kept": 10,
+   "skipped": 0,
+   "old": 15,
+   "newest_hours": 1.8
+  },
+  {
+   "section": "news",
+   "feed": "BBC World",
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "ok": true,
+   "kept": 12,
+   "skipped": 0,
+   "old": 11,
+   "newest_hours": 0.6
+  },
+  {
+   "section": "news",
+   "feed": "Guardian World",
+   "url": "https://www.theguardian.com/world/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
+  },
+  {
+   "section": "news",
+   "feed": "Al Jazeera",
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "ok": true,
+   "kept": 25,
+   "skipped": 0,
+   "old": 0,
+   "newest_hours": 0.7
+  },
+  {
+   "section": "payments",
+   "feed": "Payments Dive",
+   "url": "https://www.paymentsdive.com/feeds/news/",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 10,
+   "newest_hours": 54.5
+  },
+  {
+   "section": "payments",
+   "feed": "Finextra",
+   "url": "https://www.finextra.com/rss/headlines.aspx",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 25,
+   "newest_hours": 30.8
+  },
+  {
+   "section": "payments",
+   "feed": "PYMNTS",
+   "url": "https://www.pymnts.com/feed/",
+   "ok": true,
+   "kept": 3,
+   "skipped": 0,
+   "old": 7,
+   "newest_hours": 14.0
+  },
+  {
+   "section": "payments",
+   "feed": "Google News (AU payments)",
+   "url": "https://news.google.com/rss/search?q=(Visa+OR+Mastercard+OR+Amex+OR+Adyen+OR+Stripe+OR+Tyro+OR+eftpos+OR+surcharging)+-immigration+-migration+-%22student+visa%22+-%22visa+holders%22+-%22visa+grants%22+-%22visa+applications%22+-%22working+holiday%22+-%22Home+Affairs%22+-%22Amex+Stadium%22+-%22Tip-Off%22+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 25,
+   "newest_hours": 67.5
+  },
+  {
+   "section": "sport",
+   "feed": "BBC Football",
+   "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+   "ok": true,
+   "kept": 1,
+   "skipped": 1,
+   "old": 23,
+   "newest_hours": 10.9
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian Football",
+   "url": "https://www.theguardian.com/football/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian A-League",
+   "url": "https://www.theguardian.com/football/a-league/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/a-league/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Guardian Australia Sport",
+   "url": "https://www.theguardian.com/sport/australia-sport/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/sport/australia-sport/rss"
+  },
+  {
+   "section": "sport",
+   "feed": "Sky Sports Football",
+   "url": "https://www.skysports.com/rss/11095",
+   "ok": true,
+   "kept": 3,
+   "skipped": 0,
+   "old": 17,
+   "newest_hours": 6.4
+  },
+  {
+   "section": "sport",
+   "feed": "ABC Sport",
+   "url": "https://www.abc.net.au/news/feed/103728570/rss.xml",
+   "ok": true,
+   "kept": 1,
+   "skipped": 0,
+   "old": 3,
+   "newest_hours": 0.1
+  },
+  {
+   "section": "sport",
+   "feed": "BBC Sport",
+   "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+   "ok": true,
+   "kept": 7,
+   "skipped": 2,
+   "old": 16,
+   "newest_hours": 10.9
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Dinamo Zagreb",
+   "url": "https://news.google.com/rss/search?q=%22Dinamo+Zagreb%22+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 9,
+   "skipped": 0,
+   "old": 3,
+   "newest_hours": 5.6
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Croatian football",
+   "url": "https://news.google.com/rss/search?q=Dinamo+OR+Hajduk+OR+HNL+OR+reprezentacija+when:2d&hl=hr&gl=HR&ceid=HR:hr",
+   "ok": true,
+   "kept": 9,
+   "skipped": 1,
+   "old": 15,
+   "newest_hours": 7.8
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Croatia national team",
+   "url": "https://news.google.com/rss/search?q=%22Croatia%22+football+OR+Modric+OR+Gvardiol+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 8,
+   "skipped": 0,
+   "old": 5,
+   "newest_hours": 1.4
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Kansas City Chiefs",
+   "url": "https://news.google.com/rss/search?q=%22Kansas+City+Chiefs%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "kept": 15,
+   "skipped": 4,
+   "old": 6,
+   "newest_hours": 0.8
+  },
+  {
+   "section": "teams",
+   "feed": "Guardian NFL",
+   "url": "https://www.theguardian.com/sport/nfl/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/sport/nfl/rss"
+  },
+  {
+   "section": "teams",
+   "feed": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/rss/headlines/nfl/",
+   "ok": true,
+   "kept": 11,
+   "skipped": 12,
+   "old": 2,
+   "newest_hours": 0.7
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Boston Celtics",
+   "url": "https://news.google.com/rss/search?q=%22Boston+Celtics%22+when:2d&hl=en-US&gl=US&ceid=US:en",
+   "ok": true,
+   "kept": 20,
+   "skipped": 5,
+   "old": 0,
+   "newest_hours": 0.3
+  },
+  {
+   "section": "teams",
+   "feed": "CelticsBlog",
+   "url": "https://www.celticsblog.com/rss/current.xml",
+   "ok": true,
+   "kept": 4,
+   "skipped": 0,
+   "old": 6,
+   "newest_hours": 0.9
+  },
+  {
+   "section": "teams",
+   "feed": "Yahoo Sports NBA",
+   "url": "https://sports.yahoo.com/nba/rss.xml",
+   "ok": true,
+   "kept": 22,
+   "skipped": 3,
+   "old": 0,
+   "newest_hours": 0.5
+  },
+  {
+   "section": "teams",
+   "feed": "CBS Sports NBA",
+   "url": "https://www.cbssports.com/rss/headlines/nba/",
+   "ok": true,
+   "kept": 6,
+   "skipped": 4,
+   "old": 15,
+   "newest_hours": 0.5
+  },
+  {
+   "section": "teams",
+   "feed": "BBC Man City",
+   "url": "https://feeds.bbci.co.uk/sport/football/teams/manchester-city/rss.xml",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 24,
+   "newest_hours": 33.0
+  },
+  {
+   "section": "teams",
+   "feed": "Guardian Man City",
+   "url": "https://www.theguardian.com/football/manchestercity/rss",
+   "ok": false,
+   "error": "403 Client Error: Forbidden for url: https://www.theguardian.com/football/manchestercity/rss"
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: St George Dragons",
+   "url": "https://news.google.com/rss/search?q=%22St+George+Illawarra%22+OR+%22Dragons%22+NRL+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 13,
+   "skipped": 0,
+   "old": 12,
+   "newest_hours": 0.3
+  },
+  {
+   "section": "teams",
+   "feed": "Google News: Eurovision",
+   "url": "https://news.google.com/rss/search?q=Eurovision+when:2d&hl=en-AU&gl=AU&ceid=AU:en",
+   "ok": true,
+   "kept": 8,
+   "skipped": 2,
+   "old": 15,
+   "newest_hours": 3.1
+  },
+  {
+   "section": "teams",
+   "feed": "ESCXtra (Eurovision)",
+   "url": "https://escxtra.com/feed/",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 10,
+   "newest_hours": 55.1
+  },
+  {
+   "section": "teams",
+   "feed": "Eurovoix (Eurovision)",
+   "url": "https://eurovoix.com/feed/",
+   "ok": true,
+   "kept": 0,
+   "skipped": 0,
+   "old": 15,
+   "newest_hours": 32.3
+  },
+  {
+   "section": "wrestling",
+   "feed": "Reddit r/SquaredCircle (top today)",
+   "url": "https://www.reddit.com/r/SquaredCircle/top/.rss?t=day&limit=25",
+   "ok": false,
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/SquaredCircle/top/.rss?t=day&limit=25"
+  },
+  {
+   "section": "wrestling",
+   "feed": "F4W / Wrestling Observer",
+   "url": "https://www.f4wonline.com/feed/",
+   "ok": true,
+   "kept": 24,
+   "skipped": 1,
+   "old": 0,
+   "newest_hours": 2.4
+  },
+  {
+   "section": "wrestling",
+   "feed": "POST Wrestling",
+   "url": "https://www.postwrestling.com/feed/",
+   "ok": true,
+   "kept": 3,
+   "skipped": 0,
+   "old": 17,
+   "newest_hours": 3.0
+  },
+  {
+   "section": "wrestling",
+   "feed": "PWTorch",
+   "url": "https://www.pwtorch.com/site/feed/",
+   "ok": true,
+   "kept": 7,
+   "skipped": 7,
+   "old": 11,
+   "newest_hours": 3.7
+  },
+  {
+   "section": "wrestling",
+   "feed": "Wrestling Inc",
+   "url": "https://www.wrestlinginc.com/feed/",
+   "ok": true,
+   "kept": 6,
+   "skipped": 0,
+   "old": 14,
+   "newest_hours": 1.0
+  },
+  {
+   "section": "wrestling",
+   "feed": "Wrestleview",
+   "url": "https://www.wrestleview.com/feed/",
+   "ok": true,
+   "kept": 3,
+   "skipped": 1,
+   "old": 6,
+   "newest_hours": 23.0
+  }
+ ],
+ "private_sections": {
+  "clients": {
+   "feeds_ok": 5,
+   "feeds": 5,
+   "stories": 0
+  }
+ },
+ "candidates": {
+  "news": [
+   {
+    "title": "Australia's housing crisis pushes would-be home owners overseas",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.681,
+    "covered": false
+   },
+   {
+    "title": "The Sydney Hobart Yacht Race explained",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.612,
+    "covered": false
+   },
+   {
+    "title": "Rare rainforest restored thanks to half a century of pulling weeds",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.575,
+    "covered": false
+   },
+   {
+    "title": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.473,
+    "covered": false
+   },
+   {
+    "title": "Early shoppers trickle into Boxing Day sales after tough retail year",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.44,
+    "covered": false
+   },
+   {
+    "title": "Electrolux e-commerce sites latest to be hacked by card-skimmers",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.356,
+    "covered": false
+   },
+   {
+    "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.268,
+    "covered": false
+   },
+   {
+    "title": "King warns of 'great harm' of new technology",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.233,
+    "covered": false
+   },
+   {
+    "title": "The year that showed Peter Malinauskas is no longer invincible",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.207,
+    "covered": false
+   },
+   {
+    "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+    "sources": [
+     "Al Jazeera",
+     "BBC World"
+    ],
+    "score": 3.2,
+    "covered": false
+   },
+   {
+    "title": "Why Australia's first NBA coach has mixed feelings about getting the gig",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.112,
+    "covered": false
+   },
+   {
+    "title": "Drag queen's circus skills and Australian roots shine on global stage",
+    "sources": [
+     "ABC Just In",
+     "ABC Top Stories"
+    ],
+    "score": 3.082,
+    "covered": false
+   }
+  ],
+  "payments": [
+   {
+    "title": "’Twas the Night Before Christmas at PYMNTS",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 1.014,
+    "covered": false
+   },
+   {
+    "title": "CSG Forte Works to Restore Payments Platform After Weeklong Cyberattack Outage",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 0.893,
+    "covered": false
+   },
+   {
+    "title": "Pentagon Goes on the Offensive Against Cyber Threats",
+    "sources": [
+     "PYMNTS"
+    ],
+    "score": 0.879,
+    "covered": false
+   }
+  ],
+  "sport": [
+   {
+    "title": "66 goals in 10 games - the most remarkable day in English football history?",
+    "sources": [
+     "BBC Football",
+     "BBC Sport"
+    ],
+    "score": 3.261,
+    "covered": false
+   },
+   {
+    "title": "The stories that defined sport in 2026",
+    "sources": [
+     "BBC Sport",
+     "Sky Sports Football"
+    ],
+    "score": 2.58,
+    "covered": false
+   },
+   {
+    "title": "Tribe out of tour after Christmas Eve eye surgery",
+    "sources": [
+     "BBC Sport"
+    ],
+    "score": 1.583,
+    "covered": false
+   },
+   {
+    "title": "When England's players held a Christmas panto",
+    "sources": [
+     "BBC Sport"
+    ],
+    "score": 1.583,
+    "covered": false
+   },
+   {
+    "title": "Australia looks to respond against New Zealand as Boxing Day Test begins",
+    "sources": [
+     "ABC Sport"
+    ],
+    "score": 1.498,
+    "covered": false
+   },
+   {
+    "title": "What is it like to play sport on Christmas Day?",
+    "sources": [
+     "BBC Sport"
+    ],
+    "score": 1.453,
+    "covered": false
+   },
+   {
+    "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+    "sources": [
+     "Sky Sports Football"
+    ],
+    "score": 1.394,
+    "covered": false
+   },
+   {
+    "title": "Paul knocked out before farcical KSI confrontation",
+    "sources": [
+     "BBC Sport"
+    ],
+    "score": 1.364,
+    "covered": false
+   },
+   {
+    "title": "Aston Villa latest: Buendia pens new Villa deal",
+    "sources": [
+     "Sky Sports Football"
+    ],
+    "score": 1.285,
+    "covered": false
+   },
+   {
+    "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+    "sources": [
+     "BBC Sport"
+    ],
+    "score": 0.986,
+    "covered": false
+   }
+  ],
+  "teams": [
+   {
+    "title": "Miami Heat vs. Boston Celtics: Game Highlights - ESPN",
+    "sources": [
+     "CelticsBlog",
+     "Google News: Boston Celtics"
+    ],
+    "score": 2.292,
+    "covered": false
+   },
+   {
+    "title": "Celtics throttle Heat by 46 points for the NBA's biggest Christmas blowout since 1960 - Yahoo Sports",
+    "sources": [
+     "Google News: Boston Celtics",
+     "Yahoo Sports NBA"
+    ],
+    "score": 2.285,
+    "covered": false
+   },
+   {
+    "title": "Dinamo wins three December SuperSport HNL awards - KarloBag.eu",
+    "sources": [
+     "Google News: Croatian football",
+     "Google News: Dinamo Zagreb"
+    ],
+    "score": 2.132,
+    "covered": false
+   },
+   {
+    "title": "Gary Trent Jr. getting released by Bucks, signing with Trail Blazers after salary cap circumvention",
+    "sources": [
+     "CBS Sports NBA",
+     "Yahoo Sports NBA"
+    ],
+    "score": 2.062,
+    "covered": false
+   },
+   {
+    "title": "NBA on Christmas winners, losers: Tatum, Celtics clobber Heat; Spurs get revenge",
+    "sources": [
+     "CBS Sports NBA",
+     "Yahoo Sports NBA"
+    ],
+    "score": 2.057,
+    "covered": false
+   },
+   {
+    "title": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Bills-Broncos, Rams-Seahawks, NFL Christmas Day",
+    "sources": [
+     "CBS Sports NBA",
+     "CBS Sports NFL"
+    ],
+    "score": 1.805,
+    "covered": false
+   },
+   {
+    "title": "Boston Celtics dominate Miami Heat in Christmas Day showdown between Eastern Conference's two best teams - Fox News",
+    "sources": [
+     "Google News: Boston Celtics"
+    ],
+    "score": 1.496,
+    "covered": false
+   },
+   {
+    "title": "‘Days of hoping for the best are over’: Inside Titans’ ruthless Grant play - Herald Sun",
+    "sources": [
+     "Google News: St George Dragons"
+    ],
+    "score": 1.495,
+    "covered": false
+   },
+   {
+    "title": "Celtics shoot down Heat, notch 11th consecutive win - Reuters",
+    "sources": [
+     "Google News: Boston Celtics"
+    ],
+    "score": 1.493,
+    "covered": false
+   },
+   {
+    "title": "After big-game heartbreak, can 49ers beat Chiefs’ Patrick Mahomes when he appears vulnerable? - San Francisco Chronicle",
+    "sources": [
+     "Google News: Kansas City Chiefs"
+    ],
+    "score": 1.486,
+    "covered": false
+   },
+   {
+    "title": "Winderman’s view: Heat learn Christmas can be gifted but still must be earned - Sun Sentinel",
+    "sources": [
+     "Google News: Boston Celtics"
+    ],
+    "score": 1.486,
+    "covered": false
+   },
+   {
+    "title": "It goes from bad to worse for Heat, this time with 131-85 Christmas calamity in Boston - Sun Sentinel",
+    "sources": [
+     "Google News: Boston Celtics"
+    ],
+    "score": 1.485,
+    "covered": false
+   }
+  ],
+  "wrestling": [
+   {
+    "title": "Oba Femi & John Cena to appear on WWE Raw in Chicago next month",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "POST Wrestling"
+    ],
+    "score": 2.7,
+    "covered": false
+   },
+   {
+    "title": "Olympic gold medalist feels she was ‘tainted’ by WWE, ‘smut-rewarding industry’",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.753,
+    "covered": false
+   },
+   {
+    "title": "Report: TNA production team unaware Mustafa Ali was departing company",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.738,
+    "covered": false
+   },
+   {
+    "title": "Blake Monroe wants to make WWE women’s wrestling must-see again",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.703,
+    "covered": false
+   },
+   {
+    "title": "The Miracle On 34th Street Fight – WWE RAW 2012 | WON Flashback",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.701,
+    "covered": false
+   },
+   {
+    "title": "Kyle Fletcher believes AEW forced WWE ‘into a corner’ with Revolution announcement",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.687,
+    "covered": false
+   },
+   {
+    "title": "AEW releases final episode of ‘The Toni Storm Tapes’",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.671,
+    "covered": false
+   },
+   {
+    "title": "Harley Cameron & Kris Statlander address criticism of AEW Blood & Guts",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.67,
+    "covered": false
+   },
+   {
+    "title": "The Christmas-themed IMPACT – TNA IMPACT 2007 | WON Flashback",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.661,
+    "covered": false
+   },
+   {
+    "title": "Matt Hardy addresses potential TNA debut for former WWE wrestler",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.657,
+    "covered": false
+   },
+   {
+    "title": "Mick Foley helping deliver Christmas gifts to Florida families",
+    "sources": [
+     "F4W / Wrestling Observer"
+    ],
+    "score": 1.651,
+    "covered": false
+   },
+   {
+    "title": "WWE SmackDown Start Time Tonight (12-25-2026)",
+    "sources": [
+     "F4W / Wrestling Observer",
+     "Wrestling Inc"
+    ],
+    "score": 1.644,
+    "covered": true
+   }
+  ]
+ },
+ "picks": [
+  {
+   "section": "news",
+   "label": "Housing crisis drives Australians abroad",
+   "why": "Top Australian story",
+   "picked_by": "editor",
+   "sources": [
+    "ABC Just In",
+    "ABC Top Stories"
+   ],
+   "url": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726"
+  },
+  {
+   "section": "news",
+   "label": "Pope prays for children in Ukraine, Gaza, Sudan",
+   "why": "Global headline",
+   "picked_by": "editor",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "section": "payments",
+   "label": "CSG Forte restores payments after cyberattack",
+   "why": "Cyber outage hits payments",
+   "picked_by": "editor",
+   "sources": [
+    "PYMNTS"
+   ],
+   "url": "https://www.pymnts.com/cybersecurity/2026/csg-forte-works-restore-payments-platform-after-weeklong-cyberattack-outage/"
+  },
+  {
+   "section": "payments",
+   "label": "’Twas the Night Before Christmas at PYMNTS",
+   "why": "top-ranked story",
+   "picked_by": "ranking",
+   "sources": [
+    "PYMNTS"
+   ],
+   "url": "https://www.pymnts.com/opinion/2026/twas-the-night-before-christmas-pymnts/"
+  },
+  {
+   "section": "sport",
+   "label": "Australia aims to beat New Zealand on Boxing Day",
+   "why": "Aussie sport focus",
+   "picked_by": "editor",
+   "sources": [
+    "ABC Sport"
+   ],
+   "url": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586"
+  },
+  {
+   "section": "sport",
+   "label": "Tribe out of tour after eye surgery",
+   "why": "International sport relevance",
+   "picked_by": "editor",
+   "sources": [
+    "BBC Sport"
+   ],
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "section": "wrestling",
+   "label": "WWE SmackDown start time tonight",
+   "why": "Payments industry news",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer",
+    "Wrestling Inc"
+   ],
+   "url": "https://www.f4wonline.com/event-guides/wwe-smackdown-start-time-tonight-12-25-2026/"
+  },
+  {
+   "section": "wrestling",
+   "label": "Oba Femi & John Cena appear on WWE Raw",
+   "why": "WWE main event",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer",
+    "POST Wrestling"
+   ],
+   "url": "https://www.postwrestling.com/2026/12/25/oba-femi-john-cena-to-appear-on-wwe-raw-in-chicago-next-month/"
+  },
+  {
+   "section": "wrestling",
+   "label": "Kyle Fletcher says AEW forced WWE into corner",
+   "why": "AEW storyline",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer"
+   ],
+   "url": "https://www.f4wonline.com/news/aew/kyle-fletcher-believes-aew-forced-wwe-into-a-corner-with-revolution-announcement/"
+  },
+  {
+   "section": "wrestling",
+   "label": "AEW releases final episode of Toni Storm Tapes",
+   "why": "AEW final episode",
+   "picked_by": "editor",
+   "sources": [
+    "F4W / Wrestling Observer"
+   ],
+   "url": "https://www.f4wonline.com/news/aew/aew-releases-final-episode-of-the-toni-storm-tapes/"
+  }
+ ]
+}

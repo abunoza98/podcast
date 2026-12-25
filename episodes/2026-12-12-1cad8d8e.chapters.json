@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 27° top"
+  },
+  {
+   "startTime": 20.42,
+   "title": "Woolworths shelves empty, pork deliveries cut"
+  },
+  {
+   "startTime": 84.95,
+   "title": "Ukraine‑Russia discuss ceasefire proposals"
+  },
+  {
+   "startTime": 161.75,
+   "title": "Visa opens new Paris data centre"
+  },
+  {
+   "startTime": 193.25,
+   "title": "Samsung, Adyen broaden partnership"
+  },
+  {
+   "startTime": 223.7,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 313.8,
+   "title": "Tottenham narrow win over Charlton"
+  },
+  {
+   "startTime": 337.65,
+   "title": "Goalkeeper Hugo Lloris retires at 39"
+  },
+  {
+   "startTime": 370.63,
+   "title": "Your FPL team: new injury news"
+  },
+  {
+   "startTime": 391.3,
+   "title": "Pro wrestling"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 34° top, storms likely"
+  },
+  {
+   "startTime": 22.07,
+   "title": "Launceston historic mill damaged in bushfire"
+  },
+  {
+   "startTime": 80.87,
+   "title": "SpaceX lands first fully reusable rocket"
+  },
+  {
+   "startTime": 142.54,
+   "title": "Stripe’s Bridge receives bank charter"
+  },
+  {
+   "startTime": 149.47,
+   "title": "Corpay abandons Bill acquisition"
+  },
+  {
+   "startTime": 169.91,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 194.11,
+   "title": "Football and sport"
+  },
+  {
+   "startTime": 320.53,
+   "title": "Your FPL team: gameweek 16 recap, transfer ideas"
+  },
+  {
+   "startTime": 418.39,
+   "title": "Pro wrestling"
+  }
+ ]
+}
