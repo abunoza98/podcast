@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Adrian's Daily Brief</title>
+    <link>https://abunoza98.github.io/podcast/</link>
+    <atom:link href="https://abunoza98.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>en-au</language>
+    <description>A private daily brief: Australian and world news, football, and pro wrestling.</description>
+    <itunes:author>Adrian</itunes:author>
+    <itunes:owner><itunes:name>Adrian</itunes:name></itunes:owner>
+    <itunes:image href="https://abunoza98.github.io/podcast/cover-45b60ba3.jpg"/>
+    <image><url>https://abunoza98.github.io/podcast/cover-45b60ba3.jpg</url><title>Adrian's Daily Brief</title><link>https://abunoza98.github.io/podcast/</link></image>
+    <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <lastBuildDate>Fri, 01 Jan 2027 23:41:24 +0000</lastBuildDate>
+    <item>
+      <title>Saturday, 2 January</title>
+      <description>0:00 Weather: 23° top
+0:12 News
+1:44 Businesses Turn Payments Into Revenue Streams
+2:35 AI Tools Reduce Bank Costs and Boost Security
+3:41 Scores roundup
+4:21 Football and sport
+6:00 Junior Brumado joins Dinamo Zagreb
+6:19 Your FPL team: new injury news
+6:43 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 23° top<br>0:12 News<br>1:44 Businesses Turn Payments Into Revenue Streams<br>2:35 AI Tools Reduce Bank Costs and Boost Security<br>3:41 Scores roundup<br>4:21 Football and sport<br>6:00 Junior Brumado joins Dinamo Zagreb<br>6:19 Your FPL team: new injury news<br>6:43 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Fri, 01 Jan 2027 23:41:24 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-02-e4cb36fa</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2027-01-02-e4cb36fa.mp3" length="7694494" type="audio/mpeg"/>
+      <itunes:duration>8:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2027-01-02-e4cb36fa.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Friday, 1 January</title>
+      <description>0:00 Weather: 21° top, rain likely
+0:18 Base jumper's will changed after catastrophic injuries
+1:15 Three killed as Ukraine‑Russia truce breaks
+2:08 UK sees record cyberattacks in 2026
+2:16 Crypto hack losses triple to $10 billion
+2:47 Scores roundup
+3:25 Everton begin talks with Espanyol striker Fernandez
+4:03 Real Madrid sign 16‑year‑old Gabriel
+4:38 Your FPL team: gameweek 18 recap, gameweek 19 deadline, transfer ideas
+6:06 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 21° top, rain likely<br>0:18 Base jumper&#x27;s will changed after catastrophic injuries<br>1:15 Three killed as Ukraine‑Russia truce breaks<br>2:08 UK sees record cyberattacks in 2026<br>2:16 Crypto hack losses triple to $10 billion<br>2:47 Scores roundup<br>3:25 Everton begin talks with Espanyol striker Fernandez<br>4:03 Real Madrid sign 16‑year‑old Gabriel<br>4:38 Your FPL team: gameweek 18 recap, gameweek 19 deadline, transfer ideas<br>6:06 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 23:38:25 +0000</pubDate>
+      <guid isPermaLink="false">2027-01-01-a8cb3c44</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2027-01-01-a8cb3c44.mp3" length="7067864" type="audio/mpeg"/>
+      <itunes:duration>7:22</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2027-01-01-a8cb3c44.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Thursday, 31 December</title>
+      <description>0:00 Weather: 22° top, rain likely
+0:14 Bondi terror attack captured in photos
+0:51 Snapchat to pay $500m child safety settlement
+1:44 Coinbase hack stole $87.5m
+2:54 Banks spend $2.27 per fraud dollar
+3:52 Scores roundup
+6:42 Liverpool rally to beat Villa 5-2
+7:04 Rashford scores fastest Utd goal
+7:22 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 22° top, rain likely<br>0:14 Bondi terror attack captured in photos<br>0:51 Snapchat to pay $500m child safety settlement<br>1:44 Coinbase hack stole $87.5m<br>2:54 Banks spend $2.27 per fraud dollar<br>3:52 Scores roundup<br>6:42 Liverpool rally to beat Villa 5-2<br>7:04 Rashford scores fastest Utd goal<br>7:22 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Wed, 30 Dec 2026 23:57:47 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-31-73942b58</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-31-73942b58.mp3" length="8594835" type="audio/mpeg"/>
+      <itunes:duration>8:57</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-31-73942b58.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Wednesday, 30 December</title>
+      <description>0:00 Weather: 35° top, 43% chance of showers
+0:19 News
+2:03 Anthropic and OpenAI pressure banks on encryption
+3:11 AI fuels near‑record $5.1 trillion M&amp;A
+3:53 Scores roundup
+5:07 Leeds United 5‑0 Hull, move into top four
+5:43 Tottenham must sign striker, warns De Zerbi
+6:22 Your FPL team: new injury news
+6:45 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 35° top, 43% chance of showers<br>0:19 News<br>2:03 Anthropic and OpenAI pressure banks on encryption<br>3:11 AI fuels near‑record $5.1 trillion M&amp;A<br>3:53 Scores roundup<br>5:07 Leeds United 5‑0 Hull, move into top four<br>5:43 Tottenham must sign striker, warns De Zerbi<br>6:22 Your FPL team: new injury news<br>6:45 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 23:41:57 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-30-daaffb6a</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-30-daaffb6a.mp3" length="7683366" type="audio/mpeg"/>
+      <itunes:duration>8:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-30-daaffb6a.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Tuesday, 29 December</title>
+      <description>0:00 Weather: 28° top
+0:18 Queensland heatwave warning
+0:53 US strikes Cuba with fighter jets
+1:27 First cross‑border FedNow transactions
+1:58 State AGs challenge Dave’s national bank bid
+2:40 Scores roundup
+3:19 Was Arsenal’s goal a handball?
+3:37 Sunderland great Bobby Kerr passes away
+4:14 Your FPL team: gameweek 17 recap, gameweek 18 deadline, transfer ideas
+6:16 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 28° top<br>0:18 Queensland heatwave warning<br>0:53 US strikes Cuba with fighter jets<br>1:27 First cross‑border FedNow transactions<br>1:58 State AGs challenge Dave’s national bank bid<br>2:40 Scores roundup<br>3:19 Was Arsenal’s goal a handball?<br>3:37 Sunderland great Bobby Kerr passes away<br>4:14 Your FPL team: gameweek 17 recap, gameweek 18 deadline, transfer ideas<br>6:16 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Tue, 29 Dec 2026 01:56:20 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-29-d9b1c06b</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-29-d9b1c06b.mp3" length="7252564" type="audio/mpeg"/>
+      <itunes:duration>7:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-29-d9b1c06b.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Monday, 28 December</title>
+      <description>0:00 Weather: 27° top
+0:14 Australia won’t ‘curl up’ amid US‑China tensions
+0:51 Hezbollah commander funeral after Israeli strike
+1:36 ‘I don’t want anything except to bring my kid home’ — A mother's struggle with a visa suspension - News On 6
+2:43 Scores roundup
+5:07 Rashford scores as Man United beat Forest
+5:31 Doku’s goal lifts Man City past Newcastle
+5:54 Čavlina linked with HNL return on loan
+6:04 Chiefs announce major Travis Kelce update
+6:10 Your FPL team: new injury news
+6:45 Pro wrestling
+7:55 Football Pyramids: last week</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 27° top<br>0:14 Australia won’t ‘curl up’ amid US‑China tensions<br>0:51 Hezbollah commander funeral after Israeli strike<br>1:36 ‘I don’t want anything except to bring my kid home’ — A mother&#x27;s struggle with a visa suspension - News On 6<br>2:43 Scores roundup<br>5:07 Rashford scores as Man United beat Forest<br>5:31 Doku’s goal lifts Man City past Newcastle<br>5:54 Čavlina linked with HNL return on loan<br>6:04 Chiefs announce major Travis Kelce update<br>6:10 Your FPL team: new injury news<br>6:45 Pro wrestling<br>7:55 Football Pyramids: last week</p>]]></content:encoded>
+      <pubDate>Sun, 27 Dec 2026 22:19:01 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-28-aed96a5c</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-28-aed96a5c.mp3" length="8471276" type="audio/mpeg"/>
+      <itunes:duration>8:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-28-aed96a5c.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Sunday, 27 December</title>
+      <description>0:00 Weather: 25° top, rain likely
+0:17 Soft plastics recycling crisis hits Australia
+1:00 Hezbollah protests shut Beirut airport
+1:37 Midnight Is Free, but the View Costs $20,000
+2:28 Scores roundup
+4:11 Liverpool defender Gomez forced off field
+4:31 United, Barcelona pursue Mateta
+5:03 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 25° top, rain likely<br>0:17 Soft plastics recycling crisis hits Australia<br>1:00 Hezbollah protests shut Beirut airport<br>1:37 Midnight Is Free, but the View Costs $20,000<br>2:28 Scores roundup<br>4:11 Liverpool defender Gomez forced off field<br>4:31 United, Barcelona pursue Mateta<br>5:03 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 21:52:23 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-27-23593812</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-27-23593812.mp3" length="6491192" type="audio/mpeg"/>
+      <itunes:duration>6:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-27-23593812.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Saturday, 26 December</title>
+      <description>0:00 Weather: 23° top, rain likely
+0:16 Housing crisis drives Australians abroad
+1:13 Pope prays for children in Ukraine, Gaza, Sudan
+1:54 Payments
+4:00 Scores roundup
+4:30 Australia aims to beat New Zealand on Boxing Day
+4:47 Tribe out of tour after eye surgery
+5:14 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 23° top, rain likely<br>0:16 Housing crisis drives Australians abroad<br>1:13 Pope prays for children in Ukraine, Gaza, Sudan<br>1:54 Payments<br>4:00 Scores roundup<br>4:30 Australia aims to beat New Zealand on Boxing Day<br>4:47 Tribe out of tour after eye surgery<br>5:14 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 22:58:08 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-26-9c36478c</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-26-9c36478c.mp3" length="6483231" type="audio/mpeg"/>
+      <itunes:duration>6:45</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-26-9c36478c.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Friday, 25 December</title>
+      <description>0:00 Weather: 19° top, storms likely
+0:20 Supré breach exposes 32,000 credit cards
+1:25 Suicide bomber kills 27 at Pakistan funeral
+2:32 US Treasury sets state stablecoin rules
+3:00 Consumers likely to abandon purchases without BNPL
+3:36 Scores roundup
+4:16 Richarlison departs Spurs for Trabzonspor
+4:53 Arsenal target Vinicius Jr in January
+5:23 Your FPL team: gameweek 17 deadline
+5:48 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 19° top, storms likely<br>0:20 Supré breach exposes 32,000 credit cards<br>1:25 Suicide bomber kills 27 at Pakistan funeral<br>2:32 US Treasury sets state stablecoin rules<br>3:00 Consumers likely to abandon purchases without BNPL<br>3:36 Scores roundup<br>4:16 Richarlison departs Spurs for Trabzonspor<br>4:53 Arsenal target Vinicius Jr in January<br>5:23 Your FPL team: gameweek 17 deadline<br>5:48 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 22:58:12 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-25-7f8bca78</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-25-7f8bca78.mp3" length="6909376" type="audio/mpeg"/>
+      <itunes:duration>7:12</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-25-7f8bca78.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Thursday, 24 December</title>
+      <description>0:00 Weather: 22° top, storms likely
+0:21 Missing adults and children off Tasmania coast
+1:24 Russian strikes kill at least 14 in Ukraine
+2:27 MoneyGram fined $5 million for cyberattack
+2:50 Kakao Pay plans won‑backed stablecoin with Coinbase
+2:57 Scores roundup
+3:20 Ronaldo scores 992nd goal in Saudi Super Cup
+4:11 Arteta urges caution as Saka nears return
+4:59 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 22° top, storms likely<br>0:21 Missing adults and children off Tasmania coast<br>1:24 Russian strikes kill at least 14 in Ukraine<br>2:27 MoneyGram fined $5 million for cyberattack<br>2:50 Kakao Pay plans won‑backed stablecoin with Coinbase<br>2:57 Scores roundup<br>3:20 Ronaldo scores 992nd goal in Saudi Super Cup<br>4:11 Arteta urges caution as Saka nears return<br>4:59 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 22:59:15 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-24-bbc355df</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-24-bbc355df.mp3" length="6310807" type="audio/mpeg"/>
+      <itunes:duration>6:34</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-24-bbc355df.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Wednesday, 23 December</title>
+      <description>0:00 Weather: 34° top, storms likely
+0:22 Launceston historic mill damaged in bushfire
+1:21 SpaceX lands first fully reusable rocket
+2:23 Stripe’s Bridge receives bank charter
+2:29 Corpay abandons Bill acquisition
+2:50 Scores roundup
+3:14 Football and sport
+5:21 Your FPL team: gameweek 16 recap, transfer ideas
+6:58 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 34° top, storms likely<br>0:22 Launceston historic mill damaged in bushfire<br>1:21 SpaceX lands first fully reusable rocket<br>2:23 Stripe’s Bridge receives bank charter<br>2:29 Corpay abandons Bill acquisition<br>2:50 Scores roundup<br>3:14 Football and sport<br>5:21 Your FPL team: gameweek 16 recap, transfer ideas<br>6:58 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 23:14:32 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-23-0289fd40</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-23-0289fd40.mp3" length="7532439" type="audio/mpeg"/>
+      <itunes:duration>7:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-23-0289fd40.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Tuesday, 22 December</title>
+      <description>0:00 Weather: 27° top
+0:17 Thousands without power as SA faces fire ban
+0:57 UN recommends Catherine Pollard as interim secretary‑general
+1:37 Raiffeisen Bank pilots cross‑border stablecoin payments
+1:52 Coinbase says some customer data exposed in breach
+2:20 Scores roundup
+4:15 Man City appeal hearing concludes with outcome expected
+4:53 Martinez confirmed as new USA manager
+5:36 Celtics land great news ahead of Christmas Day matchup
+5:47 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 27° top<br>0:17 Thousands without power as SA faces fire ban<br>0:57 UN recommends Catherine Pollard as interim secretary‑general<br>1:37 Raiffeisen Bank pilots cross‑border stablecoin payments<br>1:52 Coinbase says some customer data exposed in breach<br>2:20 Scores roundup<br>4:15 Man City appeal hearing concludes with outcome expected<br>4:53 Martinez confirmed as new USA manager<br>5:36 Celtics land great news ahead of Christmas Day matchup<br>5:47 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Tue, 22 Dec 2026 00:39:29 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-22-34944968</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-22-34944968.mp3" length="7249296" type="audio/mpeg"/>
+      <itunes:duration>7:33</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-22-34944968.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Monday, 21 December</title>
+      <description>0:00 Revenge killing of police witness prompts review
+0:48 Israeli PM vows no surrender after protests
+1:34 Scores roundup
+5:00 Man United bottom at Christmas, coach optimistic
+5:31 Forest withstand nervy finish to beat Everton
+5:53 Dinamo crowned autumn champions after derby win
+6:17 Pro wrestling
+7:18 Football Pyramids: last week</description>
+      <content:encoded><![CDATA[<p>0:00 Revenge killing of police witness prompts review<br>0:48 Israeli PM vows no surrender after protests<br>1:34 Scores roundup<br>5:00 Man United bottom at Christmas, coach optimistic<br>5:31 Forest withstand nervy finish to beat Everton<br>5:53 Dinamo crowned autumn champions after derby win<br>6:17 Pro wrestling<br>7:18 Football Pyramids: last week</p>]]></content:encoded>
+      <pubDate>Sun, 20 Dec 2026 21:39:10 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-21-92af9c2f</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-21-92af9c2f.mp3" length="7742981" type="audio/mpeg"/>
+      <itunes:duration>8:04</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-21-92af9c2f.chapters.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>Sunday, 20 December</title>
+      <description>0:00 Weather: 22° top, rain likely
+0:16 News
+1:56 Uber, Illumia enable student campus spending
+2:38 Amazon signs drone delivery deal with Zipline
+3:13 Scores roundup
+6:06 Haaland scores twice, Man City beat Hull
+6:21 Gakpo nets twice as Liverpool beat Spurs
+6:37 Your FPL team: new injury news
+7:27 Pro wrestling</description>
+      <content:encoded><![CDATA[<p>0:00 Weather: 22° top, rain likely<br>0:16 News<br>1:56 Uber, Illumia enable student campus spending<br>2:38 Amazon signs drone delivery deal with Zipline<br>3:13 Scores roundup<br>6:06 Haaland scores twice, Man City beat Hull<br>6:21 Gakpo nets twice as Liverpool beat Spurs<br>6:37 Your FPL team: new injury news<br>7:27 Pro wrestling</p>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 21:21:41 +0000</pubDate>
+      <guid isPermaLink="false">2026-12-20-60a090e7</guid>
+      <enclosure url="https://abunoza98.github.io/podcast/episodes/2026-12-20-60a090e7.mp3" length="8361191" type="audio/mpeg"/>
+      <itunes:duration>8:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:chapters url="https://abunoza98.github.io/podcast/episodes/2026-12-20-60a090e7.chapters.json" type="application/json+chapters"/>
+    </item>
+  </channel>
+</rss>

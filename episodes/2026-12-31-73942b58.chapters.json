@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 22° top, rain likely"
+  },
+  {
+   "startTime": 14.26,
+   "title": "Bondi terror attack captured in photos"
+  },
+  {
+   "startTime": 51.38,
+   "title": "Snapchat to pay $500m child safety settlement"
+  },
+  {
+   "startTime": 104.37,
+   "title": "Coinbase hack stole $87.5m"
+  },
+  {
+   "startTime": 174.32,
+   "title": "Banks spend $2.27 per fraud dollar"
+  },
+  {
+   "startTime": 232.37,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 402.49,
+   "title": "Liverpool rally to beat Villa 5-2"
+  },
+  {
+   "startTime": 423.72,
+   "title": "Rashford scores fastest Utd goal"
+  },
+  {
+   "startTime": 441.79,
+   "title": "Pro wrestling"
+  }
+ ]
+}

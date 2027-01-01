@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 22° top, storms likely"
+  },
+  {
+   "startTime": 21.0,
+   "title": "Missing adults and children off Tasmania coast"
+  },
+  {
+   "startTime": 83.61,
+   "title": "Russian strikes kill at least 14 in Ukraine"
+  },
+  {
+   "startTime": 146.77,
+   "title": "MoneyGram fined $5 million for cyberattack"
+  },
+  {
+   "startTime": 169.9,
+   "title": "Kakao Pay plans won‑backed stablecoin with Coinbase"
+  },
+  {
+   "startTime": 177.34,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 200.24,
+   "title": "Ronaldo scores 992nd goal in Saudi Super Cup"
+  },
+  {
+   "startTime": 251.24,
+   "title": "Arteta urges caution as Saka nears return"
+  },
+  {
+   "startTime": 299.22,
+   "title": "Pro wrestling"
+  }
+ ]
+}

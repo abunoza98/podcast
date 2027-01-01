@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 23° top"
+  },
+  {
+   "startTime": 11.52,
+   "title": "News"
+  },
+  {
+   "startTime": 103.81,
+   "title": "Businesses Turn Payments Into Revenue Streams"
+  },
+  {
+   "startTime": 154.62,
+   "title": "AI Tools Reduce Bank Costs and Boost Security"
+  },
+  {
+   "startTime": 221.27,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 261.44,
+   "title": "Football and sport"
+  },
+  {
+   "startTime": 360.0,
+   "title": "Junior Brumado joins Dinamo Zagreb"
+  },
+  {
+   "startTime": 378.58,
+   "title": "Your FPL team: new injury news"
+  },
+  {
+   "startTime": 403.2,
+   "title": "Pro wrestling"
+  }
+ ]
+}

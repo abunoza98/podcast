@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 35° top, 43% chance of showers"
+  },
+  {
+   "startTime": 19.33,
+   "title": "News"
+  },
+  {
+   "startTime": 123.17,
+   "title": "Anthropic and OpenAI pressure banks on encryption"
+  },
+  {
+   "startTime": 190.52,
+   "title": "AI fuels near‑record $5.1 trillion M&A"
+  },
+  {
+   "startTime": 232.92,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 307.37,
+   "title": "Leeds United 5‑0 Hull, move into top four"
+  },
+  {
+   "startTime": 343.23,
+   "title": "Tottenham must sign striker, warns De Zerbi"
+  },
+  {
+   "startTime": 382.06,
+   "title": "Your FPL team: new injury news"
+  },
+  {
+   "startTime": 405.24,
+   "title": "Pro wrestling"
+  }
+ ]
+}

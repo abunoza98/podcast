@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Weather: 22° top, rain likely"
+  },
+  {
+   "startTime": 16.21,
+   "title": "News"
+  },
+  {
+   "startTime": 116.35,
+   "title": "Uber, Illumia enable student campus spending"
+  },
+  {
+   "startTime": 158.06,
+   "title": "Amazon signs drone delivery deal with Zipline"
+  },
+  {
+   "startTime": 192.71,
+   "title": "Scores roundup"
+  },
+  {
+   "startTime": 365.84,
+   "title": "Haaland scores twice, Man City beat Hull"
+  },
+  {
+   "startTime": 381.08,
+   "title": "Gakpo nets twice as Liverpool beat Spurs"
+  },
+  {
+   "startTime": 397.39,
+   "title": "Your FPL team: new injury news"
+  },
+  {
+   "startTime": 447.32,
+   "title": "Pro wrestling"
+  }
+ ]
+}
